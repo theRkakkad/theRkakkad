@@ -1,193 +1,134 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Rachit%20Kakkad&fontSize=52&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=AI%20Engineer%20%E2%80%A2%20Systems%20Builder%20%E2%80%A2%20Open%20Source%20Contributor&descAlignY=58&descSize=17" width="100%"/>
-
-</div>
-
-<div align="center">
-
-<a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=900&lines=Hi%2C+I'm+Rachit+%F0%9F%91%8B;AI+Systems+Engineer;2nd+Year+CS+%40+Swaminarayan+University;Rank+4+National+Finalist;2nd+Place+%E2%80%94+ElectroSphere+2K26;6th+Position+%E2%80%94+ECSoC+2026+(150%2B+Teams);Top+10+Finalist+%E2%80%94+Dev+Heat+2026;AWS+Student+Builder+Campus+Leader+2026" alt="Typing SVG" />
-</a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=theRkakkad&color=7c3aed&style=for-the-badge&label=PROFILE+VIEWS" />
-&nbsp;
-<a href="https://github.com/theRkakkad?tab=followers">
-  <img src="https://img.shields.io/github/followers/theRkakkad?color=7c3aed&style=for-the-badge&logo=github&label=FOLLOWERS" />
-</a>
-&nbsp;
-<img src="https://img.shields.io/badge/OPEN%20TO-COLLABORATE-10b981?style=for-the-badge" />
-&nbsp;
-<img src="https://img.shields.io/badge/GSSoC%202026-CONTRIBUTOR-f59e0b?style=for-the-badge&logo=girlscript&logoColor=white" />
-
-<br/><br/>
-
-> *"The best AI systems don't just respond — they remember, reason, and act."*
+<img src="./Assests/rachit-card.svg" width="100%" alt="Rachit Kakkad — AI Systems Engineer" />
 
 </div>
 
 <br/>
 
----
+<div align="center">
+  <img src="./Assests/divider.svg" width="100%" alt="" />
+</div>
 
-## 🧑‍💻 About Me
+<br/>
 
-<img align="right" width="300" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif"/>
+<div align="center">
 
-🎓  **2nd Year B.Tech Computer Science** @ Swaminarayan University, Kalol, Gujarat
-📈  **9.46 SGPA**
+<img src="./Assests/about-me.svg" width="100%" alt="About Me — Rachit Kakkad" />
 
-🏆  **Rank 4 National Finalist** — **National Level Hackathon**
+<br/><br/>
 
-🥈  **2nd Place** — ElectroSphere 2K26 (Software Edition)
+<img src="https://komarev.com/ghpvc/?username=theRkakkad&color=d9bd2a&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
+&nbsp;
+<a href="https://github.com/theRkakkad?tab=followers">
+  <img src="https://img.shields.io/github/followers/theRkakkad?color=0A0F1C&labelColor=0A0F1C&style=for-the-badge&logo=github&logoColor=5EE7FF&label=FOLLOWERS" alt="GitHub Followers" />
+</a>
+&nbsp;
+<!-- CONTRIBUTIONS-BADGE:START -->
+<img src="https://img.shields.io/badge/CONTRIBUTIONS-LIVE-0A0F1C?style=for-the-badge&labelColor=0A0F1C&color=5EE7FF&logo=github&logoColor=D9BD2A" alt="Total Contributions" />
+<!-- CONTRIBUTIONS-BADGE:END -->
+&nbsp;
+<img src="https://img.shields.io/badge/OPEN%20TO-COLLABORATE-0A0F1C?style=for-the-badge&labelColor=0A0F1C&color=10b981" alt="Open to Collaborate" />
+&nbsp;
+<img src="https://img.shields.io/badge/GSSoC%202026-CONTRIBUTOR-0A0F1C?style=for-the-badge&logo=girlscript&logoColor=D9BD2A" alt="GSSoC 2026 Contributor" />
 
-🏅  **Top 10 Finalist** — Dev Heat Hackathon 2026 @ IIIT Surat
+</div>
 
-🚀  **Top 6 Finalist (150+ Teams)** — ECSoC Open Source Hackathon 2026
-
-☁️  **AWS Student Builder Campus Leader 2026**
-
-🤖  Building **ARKIS** — A Local-First, Voice-First AI Desktop Operating System
-
-🩺  Creator of **Sanjeevani** — AI-Powered Hospital Bill Auditing & Medical OCR Platform for Indian Patients
-
-💻  Passionate about **AI Systems • Full-Stack Development • System Design • Open Source • Computer Vision**
-
-🌐  Portfolio → **https://rachit-hk-portfolio.vercel.app**
-
-📫  **[kakkadrachit1@gmail.com](mailto:kakkadrachit1@gmail.com)**
-
-💡  *"I don't just build applications - I build intelligent systems that solve real-world problems."*
-
-<br clear="right"/>
-
-
----
+<br/>
 
 ## 🤝 Let's Connect
 
 <div align="center">
 
 <a href="https://linkedin.com/in/rachit-kakkad-r29052007k">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  <img src="https://img.shields.io/badge/LinkedIn-0A0F1C?style=for-the-badge&logo=linkedin&logoColor=5EE7FF" alt="LinkedIn" />
 </a>
 &nbsp;
 <a href="https://rachit-hk-portfolio.vercel.app">
-  <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Portfolio-0A0F1C?style=for-the-badge&logo=vercel&logoColor=D9BD2A" alt="Portfolio" />
 </a>
 &nbsp;
 <a href="mailto:kakkadrachit1@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Gmail-0A0F1C?style=for-the-badge&logo=gmail&logoColor=D9BD2A" alt="Gmail" />
 </a>
 &nbsp;
 <a href="https://leetcode.com/u/kUyAWXHOC5/">
-  <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+  <img src="https://img.shields.io/badge/LeetCode-0A0F1C?style=for-the-badge&logo=leetcode&logoColor=D9BD2A" alt="LeetCode" />
 </a>
 &nbsp;
 <a href="https://github.com/theRkakkad">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub-0A0F1C?style=for-the-badge&logo=github&logoColor=5EE7FF" alt="GitHub" />
 </a>
 
 </div>
 
----
+<br/>
+
+<div align="center">
+  <img src="./Assests/divider.svg" width="100%" alt="" />
+</div>
+
+<br/>
+
+## 🛠️ Tech Ecosystem
+
+<details>
+<summary><b>01 · Frontend</b> &nbsp;(9)</summary>
+<p align="center"><img src="./Assests/tech-frontend.svg" width="100%" alt="Frontend: HTML5, CSS3, JavaScript, TypeScript, React, Next.js, Tailwind CSS, Vite, Three.js" /></p>
+</details>
+
+<details>
+<summary><b>02 · Backend</b> &nbsp;(10)</summary>
+<p align="center"><img src="./Assests/tech-backend.svg" width="100%" alt="Backend: Node.js, Express.js, Python, FastAPI, Flask, Django, Go, Java, C, C++" /></p>
+</details>
+
+<details>
+<summary><b>03 · AI / ML</b> &nbsp;(9)</summary>
+<p align="center"><img src="./Assests/tech-ai-ml.svg" width="100%" alt="AI / ML: PyTorch, TensorFlow, OpenCV, Scikit-learn, Hugging Face, LangChain, LangGraph, ONNX, EasyOCR" /></p>
+</details>
+
+<details>
+<summary><b>04 · Databases</b> &nbsp;(7)</summary>
+<p align="center"><img src="./Assests/tech-databases.svg" width="100%" alt="Databases: MongoDB, PostgreSQL, MySQL, SQLite, Redis, Firebase, Supabase" /></p>
+</details>
+
+<details>
+<summary><b>05 · App Development</b> &nbsp;(5)</summary>
+<p align="center"><img src="./Assests/tech-app-development.svg" width="100%" alt="App Development: Kotlin, Android, Jetpack Compose, React Native, Electron" /></p>
+</details>
+
+<details>
+<summary><b>06 · Cybersecurity</b> &nbsp;(10)</summary>
+<p align="center"><img src="./Assests/tech-cybersecurity.svg" width="100%" alt="Cybersecurity: Linux, Kali Linux, Wireshark, Burp Suite, Nmap, OWASP, Docker, Git, GitHub, AWS" /></p>
+</details>
+
+<br/>
+
+<div align="center">
+  <img src="./Assests/divider.svg" width="100%" alt="" />
+</div>
+
+<br/>
 
 ## 🏆 Achievements
 
 <div align="center">
 
-<table>
-<tr>
-<td align="center" width="25%">
-🥇<br/>
-<b>Rank 4 Finalist</b><br/>
-<sub>National Digital Identity<br/>Hackathon @ IIT Madras</sub>
-</td>
-<td align="center" width="25%">
-🥈<br/>
-<b>2nd Place</b><br/>
-<sub>ElectroSphere 2K26<br/>Software Edition</sub>
-</td>
-<td align="center" width="25%">
-🏅<br/>
-<b>Top 10</b><br/>
-<sub>Dev Heat Hackathon<br/>@ IIIT Surat 2026</sub>
-</td>
-<td align="center" width="25%">
-🎓<br/>
-<b>9.81 SGPA</b><br/>
-<sub>Swaminarayan University<br/>CS Engineering</sub>
-</td>
-</tr>
-</table>
+<img src="./Assests/achievements.svg" width="100%" alt="The Build Trajectory — Engineering Milestones" />
 
 </div>
 
----
-
-## 🛠️ Tech Stack
+<br/>
 
 <div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch,sklearn,opencv,fastapi" /><br/>
-<sub><b>🤖 AI / ML</b></sub>
-
-<br/><br/>
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,nodejs,django,express,html,css,tailwind" /><br/>
-<sub><b>🌐 Full-Stack Web</b></sub>
-
-<br/><br/>
-
-<img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,supabase,firebase,sqlite,mysql,prisma" /><br/>
-<sub><b>🗄️ Databases & Memory</b></sub>
-
-<br/><br/>
-
-<img src="https://skillicons.dev/icons?i=docker,aws,gcp,vercel,linux,git,github,githubactions,nginx,electron" /><br/>
-<sub><b>☁️ Cloud, DevOps & Desktop</b></sub>
-
-
+  <img src="./Assests/divider.svg" width="100%" alt="" />
 </div>
 
----
-
-## ⚡ What I'm Building
-
-<div align="center">
-
-<table>
-<tr>
-<td align="center" width="25%">
-<b>🧠 AGENTIC AI</b><br/><br/>
-<sub>Systems that reason, plan<br/>and execute autonomously</sub>
-</td>
-<td align="center" width="25%">
-<b>💾 MEMORY LAYERS</b><br/><br/>
-<sub>Persistent cross-session<br/>context pipelines</sub>
-</td>
-<td align="center" width="25%">
-<b>⚙️ TOOL EXECUTION</b><br/><br/>
-<sub>Real-world tool &amp;<br/>orchestration layers</sub>
-</td>
-<td align="center" width="25%">
-<b>🏗️ AI INFRA</b><br/><br/>
-<sub>Enterprise-grade AI<br/>foundation systems</sub>
-</td>
-</tr>
-</table>
-
-</div>
-
----
+<br/>
 
 ## 🌍 Open Source — Contribution Log
 
 <div align="center">
-
-<!--  ═══════════════  MASTHEAD  ═══════════════ -->
 
 ```
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -199,13 +140,9 @@
 
 </div>
 
-<!-- ════════════════════════════════════════════════════════════════════════ -->
-<!--  PR #1  —  GSoC-Org-Finder  #1565                                      -->
-<!-- ════════════════════════════════════════════════════════════════════════ -->
-
 <table>
 <tr>
-<td width="120" align="center" valign="top">
+<td width="130" align="center" valign="top">
 <br/>
 <img src="https://img.shields.io/badge/✓_MERGED-16a34a?style=flat-square&logoColor=white" /><br/><br/>
 <sub><b>GSoC-Org-Finder</b></sub><br/>
@@ -230,15 +167,9 @@
 </tr>
 </table>
 
----
-
-<!-- ════════════════════════════════════════════════════════════════════════ -->
-<!--  PR #2  —  iloveAgents  #202                                            -->
-<!-- ════════════════════════════════════════════════════════════════════════ -->
-
 <table>
 <tr>
-<td width="120" align="center" valign="top">
+<td width="130" align="center" valign="top">
 <br/>
 <img src="https://img.shields.io/badge/✓_MERGED-16a34a?style=flat-square" /><br/><br/>
 <sub><b>iloveAgents</b></sub><br/>
@@ -261,15 +192,9 @@
 </tr>
 </table>
 
----
-
-<!-- ════════════════════════════════════════════════════════════════════════ -->
-<!--  PR #3  —  iloveAgents  #197                                            -->
-<!-- ════════════════════════════════════════════════════════════════════════ -->
-
 <table>
 <tr>
-<td width="120" align="center" valign="top">
+<td width="130" align="center" valign="top">
 <br/>
 <img src="https://img.shields.io/badge/✓_MERGED-16a34a?style=flat-square" /><br/><br/>
 <sub><b>iloveAgents</b></sub><br/>
@@ -290,15 +215,9 @@
 </tr>
 </table>
 
----
-
-<!-- ════════════════════════════════════════════════════════════════════════ -->
-<!--  PR #4  —  CommitPulse  #581                                            -->
-<!-- ════════════════════════════════════════════════════════════════════════ -->
-
 <table>
 <tr>
-<td width="120" align="center" valign="top">
+<td width="130" align="center" valign="top">
 <br/>
 <img src="https://img.shields.io/badge/✓_MERGED-16a34a?style=flat-square" /><br/><br/>
 <sub><b>CommitPulse</b></sub><br/>
@@ -320,15 +239,9 @@
 </tr>
 </table>
 
----
-
-<!-- ════════════════════════════════════════════════════════════════════════ -->
-<!--  PR #5  —  CommitPulse  #186                                            -->
-<!-- ════════════════════════════════════════════════════════════════════════ -->
-
 <table>
 <tr>
-<td width="120" align="center" valign="top">
+<td width="130" align="center" valign="top">
 <br/>
 <img src="https://img.shields.io/badge/✓_MERGED-16a34a?style=flat-square" /><br/><br/>
 <sub><b>CommitPulse</b></sub><br/>
@@ -350,15 +263,9 @@
 </tr>
 </table>
 
----
-
-<!-- ════════════════════════════════════════════════════════════════════════ -->
-<!--  PR #6  —  GSoC-Org-Finder  #1430                                      -->
-<!-- ════════════════════════════════════════════════════════════════════════ -->
-
 <table>
 <tr>
-<td width="120" align="center" valign="top">
+<td width="130" align="center" valign="top">
 <br/>
 <img src="https://img.shields.io/badge/✓_MERGED-16a34a?style=flat-square" /><br/><br/>
 <sub><b>GSoC-Org-Finder</b></sub><br/>
@@ -382,8 +289,6 @@
 
 <br/>
 
-<!-- ════  CONTRIBUTION DOMAIN BAR  ════ -->
-
 <div align="center">
 
 ```
@@ -402,49 +307,86 @@ UX / Frontend Navigation      ████░░░░░░░░░░  #197
 
 </div>
 
----
+<br/>
+
+<div align="center">
+  <img src="./Assests/divider.svg" width="100%" alt="" />
+</div>
+
+<br/>
 
 ## 🧩 LeetCode
 
 <div align="center">
 
 <a href="https://leetcode.com/u/kUyAWXHOC5/">
-  <img src="https://leetcard.jacoblin.cool/kUyAWXHOC5?theme=dark&font=Fira%20Code&ext=heatmap&border=0&radius=12" width="500"/>
+  <img src="https://leetcard.jacoblin.cool/kUyAWXHOC5?theme=dark&font=Fira%20Code&ext=heatmap&border=0&radius=12" width="680" alt="LeetCode Stats" />
 </a>
 
 </div>
 
----
+<br/>
+
+<div align="center">
+  <img src="./Assests/divider.svg" width="100%" alt="" />
+</div>
+
+<br/>
 
 ## 📊 GitHub Stats
 
 <div align="center">
 
-<br/><br/>
-
-<!-- ✅ STREAK — demolab.com is independently hosted, never rate-limited, always works -->
-<img src="https://streak-stats.demolab.com/?user=theRkakkad&theme=tokyonight&hide_border=true&date_format=j%20M%5B%20Y%5D" height="165"/>
+<img src="https://streak-stats.demolab.com/?user=theRkakkad&background=0A0F1C&border=1E293B&stroke=1E293B&ring=D9BD2A&fire=D9BD2A&currStreakNum=E8ECF4&sideNums=E8ECF4&currStreakLabel=5EE7FF&sideLabels=AEB6C8&dates=7F8FB3&hide_border=true&date_format=j%20M%5B%20Y%5D" width="560" alt="GitHub Streak Stats" />
 
 <br/><br/>
 
-<!-- ✅ ACTIVITY GRAPH — independent vercel deploy by Ashutosh00710, stable -->
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=theRkakkad&bg_color=1a1b27&color=A78BFA&line=A78BFA&point=ffffff&hide_border=true&area=true&area_color=A78BFA" width="95%"/>
-
-<br/><br/>
+<img src="https://github-readme-stats.vercel.app/api?username=theRkakkad&show_icons=true&bg_color=0A0F1C&title_color=D9BD2A&icon_color=5EE7FF&text_color=E8ECF4&hide_border=true" height="215" alt="GitHub Stats" />
+&nbsp;&nbsp;
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=theRkakkad&layout=compact&bg_color=0A0F1C&title_color=D9BD2A&text_color=E8ECF4&hide_border=true" height="215" alt="Top Languages" />
 
 </div>
 
----
+<br/>
+
+<div align="center">
+  <img src="./Assests/divider.svg" width="100%" alt="" />
+</div>
+
+<br/>
 
 ## 🐍 Contribution Snake
 
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/theRkakkad/theRkakkad/output/github-contribution-grid-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/theRkakkad/theRkakkad/output/github-contribution-grid-snake.svg"/>
-  <img alt="contribution snake" src="https://raw.githubusercontent.com/theRkakkad/theRkakkad/output/github-contribution-grid-snake-dark.svg" width="100%"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/theRkakkad/theRkakkad/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/theRkakkad/theRkakkad/output/github-contribution-grid-snake.svg" />
+  <img alt="Contribution Snake" src="https://raw.githubusercontent.com/theRkakkad/theRkakkad/output/github-contribution-grid-snake-dark.svg" width="100%" />
 </picture>
 
 </div>
 
+<br/>
+
+<div align="center">
+  <img src="./Assests/divider.svg" width="100%" alt="" />
+</div>
+
+<br/>
+
+## 🏙️ Git City
+
+<div align="center">
+
+<a href="https://gitcity.natrajx.in/theRkakkad">
+  <img src="https://gitcity.natrajx.in/api/svg?username=theRkakkad&theme=aurora" width="680" alt="GitCity Skyline — theRkakkad" />
+</a>
+
+<br/><br/>
+
+<!-- LAST-UPDATED:START -->
+<sub>⚡ Auto-synced daily with live GitHub contributions</sub>
+<!-- LAST-UPDATED:END -->
+
+</div>
