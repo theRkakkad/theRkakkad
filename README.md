@@ -126,6 +126,24 @@
 
 <br/>
 
+## 🏆 GitHub Trophies
+
+<div align="center">
+
+<a href="https://github.com/theRkakkad">
+  <img src="https://github-trophies-orpin.vercel.app/api/?username=theRkakkad&theme=buddhism&no-frame=true&no-bg=true&margin-w=8&column=4&rank=SECRET%2CSSS%2CSS%2CS%2CAAA%2CAA%2CA%2CB%2CC" width="100%" alt="GitHub Trophies — theRkakkad" />
+</a>
+
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="./Assests/divider.svg" width="100%" alt="" />
+</div>
+
+<br/>
+
 ## 🌍 Open Source — Contribution Log
 
 <div align="center">
